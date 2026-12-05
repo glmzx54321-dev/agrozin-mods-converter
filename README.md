@@ -18,5 +18,5 @@
 Este é um protótipo de análise. A conversão completa de todos os arquivos ainda está em desenvolvimento. Sempre faça backup dos seus mods antes de converter!
 
 ---
-**Versão:** 1.0 | **Para:** Android 8.0+
+**Versão:** 1.0 | **Para:** Android 8.0+ 
 
