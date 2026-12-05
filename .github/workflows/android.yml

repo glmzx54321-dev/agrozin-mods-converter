@@ -1,4 +1,4 @@
- name: Build AGROZIN MODS CONVERTER APK
+name: Build AGROZIN MODS CONVERTER APK
 
 on:
   workflow_dispatch:
@@ -27,4 +27,5 @@ jobs:
         with:
           name: AGROZIN-MODS-CONVERTER-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
 
